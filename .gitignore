@@ -1,0 +1,18 @@
+# Eclipse workspace
+.metadata/
+
+# Java compiled files
+*.class
+bin/
+target/
+
+# IDE files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.pem
